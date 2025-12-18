@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Will's Message</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Creepster for title, Kalam for painted letters on wall -->
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Kalam:wght@700&family=Merriweather:wght@900&display=swap" rel="stylesheet">
+    <style>
+      body {
+        background-color: #1a1a1a;
+        font-family: 'Merriweather', serif;
+        overflow: hidden; /* Prevent scrolling during gestures */
+      }
+      .font-creepster {
+        font-family: 'Creepster', display;
+      }
+      .font-painted {
+        font-family: 'Kalam', cursive;
+      }
+      /* Custom glowing effect classes */
+      .bulb-glow {
+        filter: brightness(1.3) drop-shadow(0 0 10px currentColor) drop-shadow(0 0 20px currentColor);
+        z-index: 20;
+      }
+      /* C9 Bulb Shape */
+      .bulb-shape {
+        border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-webcam": "https://esm.sh/react-webcam@^7.2.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

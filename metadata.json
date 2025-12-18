@@ -1,0 +1,7 @@
+{
+  "name": "Will's Message",
+  "description": "A Stranger Things inspired gesture interaction board. Use your finger as a wand to light up letters and spell messages.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
